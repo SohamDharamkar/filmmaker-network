@@ -1,0 +1,32 @@
+cinecore/
+  apps/
+    web/                # Next.js frontend app
+      pages/
+      components/
+      styles/
+      public/
+      hooks/
+      utils/
+      app/              # (if using Next.js app directory)
+    api/                # Node.js backend (Express/NestJS)
+      src/
+        controllers/
+        routes/
+        services/
+        middlewares/
+        utils/
+        prisma/         # Prisma schema and client
+        uploads/        # For media uploads (S3/Firebase integration)
+      package.json
+      tsconfig.json
+      .env
+  packages/
+    ui/                 # Shared UI components (if using monorepo)
+    types/              # Shared TypeScript types/interfaces
+  prisma/
+    schema.prisma       # Main Prisma schema
+    migrations/
+  .env                  # Root environment variables
+  package.json          # Root package.json (for monorepo)
+  turbo.json            # (if using Turborepo)
+  README.md 
